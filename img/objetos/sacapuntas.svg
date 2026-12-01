@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 160 160" width="160" height="160" role="img" aria-label="Sacapuntas"><title>Sacapuntas</title><g fill="none" stroke="#3B332D" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"><path d="M70 98 L22 146" fill="none" stroke="#3B332D" stroke-width="19" /><path d="M70 98 L22 146" fill="none" stroke="#E8C547" stroke-width="12" />
+<path fill="#E8A0A8" d="M14 142 L26 154 L20 160 L8 148 Z" stroke-width="3"/>
+<path fill="#E4E7EA" d="M44 62 L60 46 L122 46 L106 62 Z"/>
+<path fill="#9AA1A8" d="M106 62 L122 46 L122 98 L106 114 Z"/>
+<rect x="44" y="62" width="62" height="52" fill="#C9CDD2"/>
+<circle cx="74" cy="90" r="13" fill="#3E3A38"/>
+<path fill="#E9C99A" d="M66 96 L80 84 L84 88 Z" stroke-width="2"/>
+<rect x="66" y="48" width="44" height="10" rx="1" fill="#8A9097" stroke-width="2.5" transform="skewX(-20) translate(18 0)"/>
+<circle cx="104" cy="53" r="3" fill="#E4E7EA" stroke-width="2"/></g></svg>

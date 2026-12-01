@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 160 160" width="160" height="160" role="img" aria-label="Zapatilla de casa"><title>Zapatilla de casa</title><g fill="none" stroke="#3B332D" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"><defs><clipPath id="c-zapatilla"><path d="M18 106 Q16 80 40 74 Q70 68 98 80 L102 106 Z"/></clipPath></defs>
+<path fill="#E2D2B2" d="M90 96 Q120 96 148 98 L148 106 L96 106 Z"/>
+<path fill="#8C3E44" d="M18 106 Q16 80 40 74 Q70 68 98 80 L102 106 Z"/>
+<g clip-path="url(#c-zapatilla)" stroke="#5E2A2E" stroke-width="2.5"><path d="M30 60 L30 110 M50 60 L50 110 M70 60 L70 110 M90 60 L90 110 M10 84 L110 84 M10 96 L110 96"/></g>
+<path stroke="#D9B07A" stroke-width="2" d="M40 60 L40 110 M80 60 L80 110" clip-path="url(#c-zapatilla)"/>
+<path fill="#6E5A48" d="M12 106 L150 106 L150 112 Q150 120 142 120 L22 120 Q12 120 12 112 Z"/></g></svg>

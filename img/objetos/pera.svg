@@ -1,0 +1,4 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 160 160" width="160" height="160" role="img" aria-label="Pera"><title>Pera</title><g fill="none" stroke="#3B332D" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"><path fill="#B9C24E" d="M80 32 C68 32 64 46 64 58 C64 72 42 84 42 110 C42 134 62 144 80 144 C98 144 118 134 118 110 C118 84 96 72 96 58 C96 46 92 32 80 32 Z"/>
+<ellipse cx="60" cy="110" rx="6" ry="13" fill="#D3D97A" stroke="none" transform="rotate(10 60 110)"/>
+<path d="M80 34 Q80 22 74 14" fill="none" stroke="#3B332D" stroke-width="10" /><path d="M80 34 Q80 22 74 14" fill="none" stroke="#8A5E36" stroke-width="3" />
+<path fill="#6E9A4A" d="M80 26 Q94 10 110 18 Q96 32 80 26 Z"/></g></svg>

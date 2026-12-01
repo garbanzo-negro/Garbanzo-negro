@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 160 160" width="160" height="160" role="img" aria-label="Cepillo de dientes"><title>Cepillo de dientes</title><g fill="none" stroke="#3B332D" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"><g transform="rotate(38 80 80)">
+<rect x="72" y="44" width="16" height="108" rx="8" fill="#5A8AC0"/>
+<rect x="72" y="40" width="16" height="8" fill="#5A8AC0" stroke="none"/>
+<path fill="#5A8AC0" d="M74 8 L86 8 Q88 8 88 12 L88 48 L72 48 L72 12 Q72 8 74 8 Z"/>
+<rect x="88" y="10" width="14" height="34" rx="2" fill="#FFFFFF"/>
+<path d="M88 16 L100 16 M88 21 L100 21 M88 26 L100 26 M88 31 L100 31 M88 36 L100 36 " stroke="#9DB8D6" stroke-width="2"/>
+<path stroke="#3E6A9A" stroke-width="2.5" d="M80 70 L80 136"/></g></g></svg>

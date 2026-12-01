@@ -1,0 +1,75 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Garbanzo negro</title>
+  <meta name="description" content="Entre cuatro imágenes hay una que no es de la familia. Encuéntrela, a su ritmo.">
+  <link rel="icon" href="icons/favicon.svg" type="image/svg+xml">
+  <link rel="icon" href="icons/favicon-32.png" sizes="32x32" type="image/png">
+  <link rel="apple-touch-icon" href="icons/apple-touch-icon.png">
+  <link rel="manifest" href="manifest.webmanifest">
+  <meta name="theme-color" content="#F5EFE3">
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <meta name="mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-title" content="Garbanzo negro">
+  <link rel="preload" href="fonts/fraunces-700.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="fonts/source-sans-3-400.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <main id="app">
+    <!-- INICIO -->
+    <section id="pantalla-inicio" class="pantalla pantalla-inicio" aria-labelledby="titulo-app">
+      <div class="inicio-centro">
+        <img class="logo-inicio" src="icons/logo.svg" alt="" width="200" height="200">
+        <h1 id="titulo-app" class="titulo-app" tabindex="-1">Garbanzo negro</h1>
+        <p class="lema">Entre estas cuatro imágenes hay una que no es de la familia. ¿Sabe cuál es?</p>
+      </div>
+      <div class="acciones">
+        <button type="button" class="boton boton-principal" id="btn-empezar" disabled>Empezar</button>
+      </div>
+      <p class="aviso-carga" id="aviso-carga" role="status"></p>
+    </section>
+
+    <!-- PARTIDA -->
+    <section id="pantalla-juego" class="pantalla pantalla-juego" hidden aria-labelledby="pregunta">
+      <header class="barra">
+        <button type="button" class="boton-discreto boton-salir" id="btn-salir">Inicio</button>
+        <button type="button" class="boton-discreto boton-escuchar" id="btn-escuchar" hidden aria-label="Escuchar la pregunta">
+          <svg viewBox="0 0 24 24" width="26" height="26" aria-hidden="true"><path d="M4 9h4l5-4v14l-5-4H4z" fill="currentColor"/><path d="M16 8.5a5 5 0 0 1 0 7M18.5 6a8.5 8.5 0 0 1 0 12" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>
+          <span>Escuchar</span>
+        </button>
+      </header>
+
+      <div class="encabezado">
+        <p class="progreso" id="progreso"></p>
+        <h2 class="pregunta" id="pregunta" tabindex="-1">¿Cuál no es de la familia?</h2>
+      </div>
+
+      <div class="cuadricula" id="cuadricula" role="group" aria-labelledby="pregunta"></div>
+
+      <p class="mensaje" id="mensaje" role="status" aria-live="polite"></p>
+
+      <div class="zona-siguiente" id="zona-siguiente" hidden>
+        <button type="button" class="boton boton-principal" id="btn-siguiente">Siguiente</button>
+      </div>
+    </section>
+
+    <!-- CIERRE -->
+    <section id="pantalla-cierre" class="pantalla pantalla-cierre" hidden aria-labelledby="titulo-cierre">
+      <img class="logo-cierre" src="icons/logo-transparente.svg" alt="" width="200" height="200">
+      <h1 class="titulo-cierre" id="titulo-cierre" tabindex="-1">Ha completado la ronda. <span>¡Muy bien!</span></h1>
+      <p class="subtitulo">Estas eran las que no encajaban:</p>
+      <ul class="resumen" id="resumen"></ul>
+      <div class="acciones">
+        <button type="button" class="boton boton-principal" id="btn-otra">Jugar otra ronda</button>
+        <button type="button" class="boton boton-secundario" id="btn-volver">Volver al inicio</button>
+      </div>
+    </section>
+  </main>
+
+  <script src="ronda.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>

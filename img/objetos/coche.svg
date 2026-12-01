@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 160 160" width="160" height="160" role="img" aria-label="Coche"><title>Coche</title><g fill="none" stroke="#3B332D" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"><path fill="#4F7AA0" d="M14 104 L14 86 Q16 74 30 72 L46 70 L62 50 Q66 46 74 46 L108 46 Q116 46 120 52 L134 70 Q146 72 148 84 L148 104 Z"/>
+<path fill="#CFE0EE" d="M66 54 L86 54 L86 70 L52 70 Z"/><path fill="#CFE0EE" d="M92 54 L112 54 L124 70 L92 70 Z"/>
+<path stroke="#3A6088" stroke-width="2.5" d="M88 72 L88 100 M58 72 L56 100 M98 80 L106 80"/>
+<path fill="#F2D06B" d="M14 82 L22 80 L22 88 L14 88 Z"/><path fill="#C8403A" d="M148 82 L142 82 L142 90 L148 90 Z"/>
+<rect x="10" y="98" width="142" height="8" rx="4" fill="#C9CDD2"/>
+<circle cx="44" cy="104" r="15" fill="#2E2A28"/><circle cx="44" cy="104" r="6.75" fill="#C9CDD2" stroke-width="2.5"/><circle cx="118" cy="104" r="15" fill="#2E2A28"/><circle cx="118" cy="104" r="6.75" fill="#C9CDD2" stroke-width="2.5"/></g></svg>

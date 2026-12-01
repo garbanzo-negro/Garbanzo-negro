@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 160 160" width="160" height="160" role="img" aria-label="Tambor"><title>Tambor</title><g fill="none" stroke="#3B332D" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"><path d="M36 14 L96 58" fill="none" stroke="#3B332D" stroke-width="11" /><path d="M36 14 L96 58" fill="none" stroke="#D9B07A" stroke-width="4" /><path d="M124 14 L64 58" fill="none" stroke="#3B332D" stroke-width="11" /><path d="M124 14 L64 58" fill="none" stroke="#D9B07A" stroke-width="4" />
+<path fill="#B8484A" d="M30 64 L30 118 Q80 142 130 118 L130 64 Z"/>
+<path fill="#D9A93A" d="M30 108 Q80 132 130 108 L130 120 Q80 144 30 120 Z"/>
+<path d="M34.0 75.5 L49.4 125.1 L64.8 83.3 L80.2 128.0 L95.6 83.3 L111.0 125.0 L126.4 75.2 " stroke="#FBF8F1" stroke-width="3"/>
+<ellipse cx="80" cy="64" rx="50" ry="14" fill="#F1EBDD"/>
+<path fill="none" stroke="#D9A93A" stroke-width="5" d="M30 66 Q80 90 130 66"/>
+<circle cx="36" cy="14" r="5" fill="#B98A5A"/><circle cx="124" cy="14" r="5" fill="#B98A5A"/></g></svg>

@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 160 160" width="160" height="160" role="img" aria-label="Llave inglesa"><title>Llave inglesa</title><g fill="none" stroke="#3B332D" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"><g transform="rotate(-40 80 80)">
+<rect x="71" y="62" width="18" height="88" rx="9" fill="#C9CDD2"/>
+<ellipse cx="80" cy="138" rx="4" ry="5" fill="#FBF8F1"/>
+<path fill="#C9CDD2" d="M56 20 L68 20 L68 42 L92 42 L92 20 L104 20 Q112 48 92 66 L68 66 Q48 48 56 20 Z"/>
+<rect x="70" y="50" width="20" height="10" rx="3" fill="#9AA1A8"/>
+<path stroke-width="2" d="M74 50 L74 60 M78 50 L78 60 M82 50 L82 60 M86 50 L86 60"/></g></g></svg>

@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 160 160" width="160" height="160" role="img" aria-label="Cigüeña"><title>Cigüeña</title><g fill="none" stroke="#3B332D" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"><path d="M84 80 L82 112 L80 146 M72 148 L80 146 L88 149 M98 80 L100 112 L102 146 M94 149 L102 146 L110 148" fill="none" stroke="#3B332D" stroke-width="10" /><path d="M84 80 L82 112 L80 146 M72 148 L80 146 L88 149 M98 80 L100 112 L102 146 M94 149 L102 146 L110 148" fill="none" stroke="#D9483A" stroke-width="3" />
+<g fill="#FFFFFF" stroke="#3B332D" stroke-width="7"><ellipse cx="94" cy="64" rx="34" ry="18" transform="rotate(-12 94 64)"/><circle cx="56" cy="24" r="10"/><path d="M50 26 L64 24 L72 62 L58 64 Z"/></g><g fill="#FFFFFF" stroke="none"><ellipse cx="94" cy="64" rx="34" ry="18" transform="rotate(-12 94 64)"/><circle cx="56" cy="24" r="10"/><path d="M50 26 L64 24 L72 62 L58 64 Z"/></g>
+<path fill="#2E2A28" d="M82 54 Q112 40 136 56 L146 70 Q114 80 90 76 Z"/>
+<path stroke="#FFFFFF" stroke-width="2" d="M104 62 L124 70 M100 68 L118 74"/>
+<path fill="#D9483A" d="M48 21 L14 34 L48 29 Z"/></g></svg>

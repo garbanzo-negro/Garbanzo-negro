@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 160 160" width="160" height="160" role="img" aria-label="Cama"><title>Cama</title><g fill="none" stroke="#3B332D" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"><rect x="12" y="36" width="18" height="104" rx="5" fill="#B98A5A"/>
+<rect x="130" y="72" width="16" height="68" rx="5" fill="#B98A5A"/>
+<rect x="28" y="104" width="104" height="14" fill="#8A5E36"/>
+<rect x="28" y="80" width="104" height="26" rx="4" fill="#FFFFFF"/>
+<rect x="32" y="64" width="36" height="20" rx="10" fill="#FFFFFF"/>
+<path fill="#4E6E9A" d="M62 76 L132 76 L132 120 L62 120 Q56 98 62 76 Z"/>
+<path fill="#E9E6DE" d="M62 76 L76 76 Q70 98 74 120 L62 120 Q56 98 62 76 Z"/>
+<path stroke="#3A5880" stroke-width="2.5" d="M90 82 Q96 100 92 116 M112 82 Q116 100 114 116"/></g></svg>

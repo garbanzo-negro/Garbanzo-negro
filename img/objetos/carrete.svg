@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 160 160" width="160" height="160" role="img" aria-label="Carrete de hilo"><title>Carrete de hilo</title><g fill="none" stroke="#3B332D" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"><path fill="#B98A5A" d="M40 118 L40 126 Q40 138 80 138 Q120 138 120 126 L120 118 Z"/>
+<ellipse cx="80" cy="118" rx="40" ry="10" fill="#D9B07A"/>
+<path fill="#3E6A9A" d="M52 40 L52 120 Q80 128 108 120 L108 40 Z"/>
+<path d="M53 50 Q80 55 107 50 M53 58 Q80 63 107 58 M53 66 Q80 71 107 66 M53 74 Q80 79 107 74 M53 82 Q80 87 107 82 M53 90 Q80 95 107 90 M53 98 Q80 103 107 98 M53 106 Q80 111 107 106 " stroke="#2E5480" stroke-width="2"/>
+<path d="M108 76 Q140 86 136 112 Q133 130 146 140" fill="none" stroke="#3B332D" stroke-width="9" /><path d="M108 76 Q140 86 136 112 Q133 130 146 140" fill="none" stroke="#3E6A9A" stroke-width="2" />
+<path fill="#B98A5A" d="M40 34 L40 42 Q40 54 80 54 Q120 54 120 42 L120 34 Z"/>
+<ellipse cx="80" cy="34" rx="40" ry="10" fill="#D9B07A"/>
+<ellipse cx="80" cy="34" rx="8" ry="3" fill="#3B332D"/></g></svg>

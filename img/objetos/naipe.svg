@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 160 160" width="160" height="160" role="img" aria-label="Carta de la baraja"><title>Carta de la baraja</title><g fill="none" stroke="#3B332D" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"><rect x="32" y="12" width="96" height="136" rx="8" fill="#FFFFFF"/>
+<rect x="40" y="20" width="80" height="120" rx="4" stroke="#D9A93A" stroke-width="2"/>
+<path stroke="#FFFFFF" stroke-width="5" d="M40 46 L40 58 M120 46 L120 58"/>
+<text x="46" y="38" font-family="Georgia, serif" font-size="16" font-weight="700" fill="#3B332D" stroke="none">1</text>
+<text x="114" y="134" font-family="Georgia, serif" font-size="16" font-weight="700" fill="#3B332D" stroke="none" text-anchor="end">1</text>
+<circle cx="80" cy="80" r="30" fill="#E8C547"/>
+<circle cx="80" cy="80" r="21" stroke="#B8862A" stroke-width="3"/>
+<ellipse cx="80" cy="70" rx="3.5" ry="6" fill="#C8403A" stroke-width="2" transform="rotate(0 80 80)"/><ellipse cx="80" cy="70" rx="3.5" ry="6" fill="#C8403A" stroke-width="2" transform="rotate(45 80 80)"/><ellipse cx="80" cy="70" rx="3.5" ry="6" fill="#C8403A" stroke-width="2" transform="rotate(90 80 80)"/><ellipse cx="80" cy="70" rx="3.5" ry="6" fill="#C8403A" stroke-width="2" transform="rotate(135 80 80)"/><ellipse cx="80" cy="70" rx="3.5" ry="6" fill="#C8403A" stroke-width="2" transform="rotate(180 80 80)"/><ellipse cx="80" cy="70" rx="3.5" ry="6" fill="#C8403A" stroke-width="2" transform="rotate(225 80 80)"/><ellipse cx="80" cy="70" rx="3.5" ry="6" fill="#C8403A" stroke-width="2" transform="rotate(270 80 80)"/><ellipse cx="80" cy="70" rx="3.5" ry="6" fill="#C8403A" stroke-width="2" transform="rotate(315 80 80)"/>
+<circle cx="80" cy="80" r="5" fill="#2F4A6B" stroke-width="2"/></g></svg>

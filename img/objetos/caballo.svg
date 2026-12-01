@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 160 160" width="160" height="160" role="img" aria-label="Caballo"><title>Caballo</title><g fill="none" stroke="#3B332D" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"><path fill="#4A3020" d="M128 66 Q150 76 144 116 Q136 98 124 82 Z"/>
+<g fill="#8A5A3A" stroke="#3B332D" stroke-width="7"><ellipse cx="94" cy="80" rx="40" ry="22"/>
+<path d="M40 30 L58 34 Q72 50 86 62 L68 92 Q58 70 38 54 Z"/>
+<path d="M18 62 Q10 56 16 48 L34 26 Q44 20 52 28 L56 40 Q48 48 34 64 Q26 70 18 62 Z"/>
+<path d="M42 30 L44 14 L52 28 Z"/>
+<rect x="60" y="84" width="10" height="58" rx="3"/><rect x="74" y="84" width="10" height="58" rx="3"/><rect x="108" y="84" width="10" height="58" rx="3"/><rect x="122" y="84" width="10" height="58" rx="3"/></g><g fill="#8A5A3A" stroke="none"><ellipse cx="94" cy="80" rx="40" ry="22"/>
+<path d="M40 30 L58 34 Q72 50 86 62 L68 92 Q58 70 38 54 Z"/>
+<path d="M18 62 Q10 56 16 48 L34 26 Q44 20 52 28 L56 40 Q48 48 34 64 Q26 70 18 62 Z"/>
+<path d="M42 30 L44 14 L52 28 Z"/>
+<rect x="60" y="84" width="10" height="58" rx="3"/><rect x="74" y="84" width="10" height="58" rx="3"/><rect x="108" y="84" width="10" height="58" rx="3"/><rect x="122" y="84" width="10" height="58" rx="3"/></g>
+<path fill="#4A3020" d="M46 24 Q64 36 84 58 L76 64 Q60 46 44 34 Z"/>
+<path stroke="#6E442A" stroke-width="2.5" d="M110 96 Q120 92 124 84"/>
+<rect x="60" y="136" width="10" height="7" rx="2" fill="#3A2A20" stroke-width="2.5"/><rect x="74" y="136" width="10" height="7" rx="2" fill="#3A2A20" stroke-width="2.5"/><rect x="108" y="136" width="10" height="7" rx="2" fill="#3A2A20" stroke-width="2.5"/><rect x="122" y="136" width="10" height="7" rx="2" fill="#3A2A20" stroke-width="2.5"/></g></svg>

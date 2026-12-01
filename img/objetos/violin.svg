@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 160 160" width="160" height="160" role="img" aria-label="Violín"><title>Violín</title><g fill="none" stroke="#3B332D" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"><path d="M20 150 L146 34" fill="none" stroke="#3B332D" stroke-width="9.5" /><path d="M20 150 L146 34" fill="none" stroke="#6B4226" stroke-width="2.5" /><path stroke="#E9E1D0" stroke-width="2" d="M26 150 L148 40"/>
+<g transform="rotate(-18 80 80)">
+<g fill="#A8532A" stroke="#3B332D" stroke-width="7"><ellipse cx="80" cy="64" rx="22" ry="20"/><ellipse cx="80" cy="110" rx="27" ry="24"/><rect x="66" y="64" width="28" height="48"/></g><g fill="#A8532A" stroke="none"><ellipse cx="80" cy="64" rx="22" ry="20"/><ellipse cx="80" cy="110" rx="27" ry="24"/><rect x="66" y="64" width="28" height="48"/></g>
+<path stroke="#3A2A20" stroke-width="2.5" d="M68 86 q-4 8 0 12 q4 6 0 12 M92 86 q4 8 0 12 q-4 6 0 12"/>
+<path fill="#2E2622" d="M76 20 L84 20 L85 104 L75 104 Z"/>
+<path fill="#2E2622" d="M74 112 L86 112 L84 132 L76 132 Z"/>
+<rect x="70" y="100" width="20" height="4" fill="#E2C89A" stroke-width="2"/>
+<circle cx="80" cy="14" r="7" fill="#7A3A1E"/><path stroke="#3A2A20" stroke-width="2" d="M80 14 m-3 0 a3 3 0 1 1 3 3"/>
+<path stroke="#F3EBDA" stroke-width="1" d="M78 22 L78 128 M82 22 L82 128"/></g></g></svg>

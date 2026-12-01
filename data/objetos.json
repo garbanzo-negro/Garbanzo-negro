@@ -1,0 +1,187 @@
+{
+  "familias": {
+    "cubiertos": {
+      "nombre": "Cubiertos",
+      "frase": "son cubiertos",
+      "ambitos": ["cocina", "corte"]
+    },
+    "cocina": {
+      "nombre": "Utensilios de cocina",
+      "frase": "son utensilios de cocina",
+      "ambitos": ["cocina"]
+    },
+    "frutas": {
+      "nombre": "Frutas",
+      "frase": "son frutas",
+      "ambitos": ["alimentos", "plantas"]
+    },
+    "verduras": {
+      "nombre": "Verduras y hortalizas",
+      "frase": "son verduras y hortalizas",
+      "ambitos": ["alimentos", "plantas"]
+    },
+    "flores": {
+      "nombre": "Flores",
+      "frase": "son flores",
+      "ambitos": ["plantas"]
+    },
+    "herramientas": {
+      "nombre": "Herramientas",
+      "frase": "son herramientas",
+      "ambitos": ["taller", "escritorio", "corte"]
+    },
+    "costura": {
+      "nombre": "Costura",
+      "frase": "son cosas de costura",
+      "ambitos": ["costura", "ropa", "escritorio", "taller", "corte", "aseo"]
+    },
+    "ropa": {
+      "nombre": "Prendas de ropa",
+      "frase": "son prendas de ropa",
+      "ambitos": ["ropa", "costura"]
+    },
+    "calzado": {
+      "nombre": "Calzado",
+      "frase": "se llevan en los pies",
+      "ambitos": ["ropa"]
+    },
+    "granja": {
+      "nombre": "Animales de granja",
+      "frase": "son animales de granja",
+      "ambitos": ["animales"]
+    },
+    "aves": {
+      "nombre": "Aves",
+      "frase": "son aves",
+      "ambitos": ["animales"]
+    },
+    "musica": {
+      "nombre": "Instrumentos musicales",
+      "frase": "son instrumentos musicales",
+      "ambitos": ["musica"]
+    },
+    "muebles": {
+      "nombre": "Muebles",
+      "frase": "son muebles",
+      "ambitos": ["casa"]
+    },
+    "bano": {
+      "nombre": "Cosas del baño",
+      "frase": "son cosas del baño",
+      "ambitos": ["aseo"]
+    },
+    "transporte": {
+      "nombre": "Medios de transporte",
+      "frase": "son medios de transporte",
+      "ambitos": ["transporte"]
+    },
+    "escritorio": {
+      "nombre": "Material de escritorio",
+      "frase": "son material de escritorio",
+      "ambitos": ["escritorio", "taller"]
+    },
+    "juegos": {
+      "nombre": "Juegos de mesa",
+      "frase": "se usan en juegos de mesa",
+      "ambitos": ["juegos"]
+    }
+  },
+  "objetos": [
+    { "id": "tenedor", "nombre": "Tenedor", "articulo": "el", "imagen": "img/objetos/tenedor.svg", "familias": ["cubiertos"] },
+    { "id": "cuchara", "nombre": "Cuchara", "articulo": "la", "imagen": "img/objetos/cuchara.svg", "familias": ["cubiertos"] },
+    { "id": "cucharilla", "nombre": "Cucharilla", "articulo": "la", "imagen": "img/objetos/cucharilla.svg", "familias": ["cubiertos"] },
+    { "id": "cuchillo", "nombre": "Cuchillo", "articulo": "el", "imagen": "img/objetos/cuchillo.svg", "familias": ["cubiertos"] },
+    { "id": "pala-pescado", "nombre": "Pala de pescado", "articulo": "la", "imagen": "img/objetos/pala-pescado.svg", "familias": ["cubiertos"] },
+    { "id": "sarten", "nombre": "Sartén", "articulo": "la", "imagen": "img/objetos/sarten.svg", "familias": ["cocina"] },
+    { "id": "olla", "nombre": "Olla", "articulo": "la", "imagen": "img/objetos/olla.svg", "familias": ["cocina"] },
+    { "id": "cucharon", "nombre": "Cucharón", "articulo": "el", "imagen": "img/objetos/cucharon.svg", "familias": ["cocina"] },
+    { "id": "rodillo", "nombre": "Rodillo", "articulo": "el", "imagen": "img/objetos/rodillo.svg", "familias": ["cocina"] },
+    { "id": "rallador", "nombre": "Rallador", "articulo": "el", "imagen": "img/objetos/rallador.svg", "familias": ["cocina"] },
+    { "id": "colador", "nombre": "Colador", "articulo": "el", "imagen": "img/objetos/colador.svg", "familias": ["cocina"] },
+    { "id": "manzana", "nombre": "Manzana", "articulo": "la", "imagen": "img/objetos/manzana.svg", "familias": ["frutas"] },
+    { "id": "platano", "nombre": "Plátano", "articulo": "el", "imagen": "img/objetos/platano.svg", "familias": ["frutas"] },
+    { "id": "pera", "nombre": "Pera", "articulo": "la", "imagen": "img/objetos/pera.svg", "familias": ["frutas"] },
+    { "id": "naranja", "nombre": "Naranja", "articulo": "la", "imagen": "img/objetos/naranja.svg", "familias": ["frutas"] },
+    { "id": "uvas", "nombre": "Uvas", "articulo": "las", "imagen": "img/objetos/uvas.svg", "familias": ["frutas"] },
+    { "id": "fresa", "nombre": "Fresa", "articulo": "la", "imagen": "img/objetos/fresa.svg", "familias": ["frutas"] },
+    { "id": "cerezas", "nombre": "Cerezas", "articulo": "las", "imagen": "img/objetos/cerezas.svg", "familias": ["frutas"] },
+    { "id": "sandia", "nombre": "Sandía", "articulo": "la", "imagen": "img/objetos/sandia.svg", "familias": ["frutas"] },
+    { "id": "zanahoria", "nombre": "Zanahoria", "articulo": "la", "imagen": "img/objetos/zanahoria.svg", "familias": ["verduras"] },
+    { "id": "lechuga", "nombre": "Lechuga", "articulo": "la", "imagen": "img/objetos/lechuga.svg", "familias": ["verduras"] },
+    { "id": "cebolla", "nombre": "Cebolla", "articulo": "la", "imagen": "img/objetos/cebolla.svg", "familias": ["verduras"] },
+    { "id": "pimiento", "nombre": "Pimiento", "articulo": "el", "imagen": "img/objetos/pimiento.svg", "familias": ["verduras"] },
+    { "id": "berenjena", "nombre": "Berenjena", "articulo": "la", "imagen": "img/objetos/berenjena.svg", "familias": ["verduras"] },
+    { "id": "ajo", "nombre": "Ajo", "articulo": "el", "imagen": "img/objetos/ajo.svg", "familias": ["verduras"] },
+    { "id": "rosa", "nombre": "Rosa", "articulo": "la", "imagen": "img/objetos/rosa.svg", "familias": ["flores"] },
+    { "id": "margarita", "nombre": "Margarita", "articulo": "la", "imagen": "img/objetos/margarita.svg", "familias": ["flores"] },
+    { "id": "tulipan", "nombre": "Tulipán", "articulo": "el", "imagen": "img/objetos/tulipan.svg", "familias": ["flores"] },
+    { "id": "girasol", "nombre": "Girasol", "articulo": "el", "imagen": "img/objetos/girasol.svg", "familias": ["flores"] },
+    { "id": "clavel", "nombre": "Clavel", "articulo": "el", "imagen": "img/objetos/clavel.svg", "familias": ["flores"] },
+    { "id": "amapola", "nombre": "Amapola", "articulo": "la", "imagen": "img/objetos/amapola.svg", "familias": ["flores"] },
+    { "id": "martillo", "nombre": "Martillo", "articulo": "el", "imagen": "img/objetos/martillo.svg", "familias": ["herramientas"] },
+    { "id": "destornillador", "nombre": "Destornillador", "articulo": "el", "imagen": "img/objetos/destornillador.svg", "familias": ["herramientas"] },
+    { "id": "alicates", "nombre": "Alicates", "articulo": "los", "imagen": "img/objetos/alicates.svg", "familias": ["herramientas"] },
+    { "id": "serrucho", "nombre": "Serrucho", "articulo": "el", "imagen": "img/objetos/serrucho.svg", "familias": ["herramientas"] },
+    { "id": "llave-inglesa", "nombre": "Llave inglesa", "articulo": "la", "imagen": "img/objetos/llave-inglesa.svg", "familias": ["herramientas"] },
+    { "id": "aguja", "nombre": "Aguja", "articulo": "la", "imagen": "img/objetos/aguja.svg", "familias": ["costura"] },
+    { "id": "carrete", "nombre": "Carrete de hilo", "articulo": "el", "imagen": "img/objetos/carrete.svg", "familias": ["costura"] },
+    { "id": "tijeras", "nombre": "Tijeras", "articulo": "las", "imagen": "img/objetos/tijeras.svg", "familias": ["costura"] },
+    { "id": "dedal", "nombre": "Dedal", "articulo": "el", "imagen": "img/objetos/dedal.svg", "familias": ["costura"] },
+    { "id": "boton", "nombre": "Botón", "articulo": "el", "imagen": "img/objetos/boton.svg", "familias": ["costura"] },
+    { "id": "ovillo", "nombre": "Ovillo de lana", "articulo": "el", "imagen": "img/objetos/ovillo.svg", "familias": ["costura"] },
+    { "id": "camisa", "nombre": "Camisa", "articulo": "la", "imagen": "img/objetos/camisa.svg", "familias": ["ropa"] },
+    { "id": "pantalon", "nombre": "Pantalón", "articulo": "el", "imagen": "img/objetos/pantalon.svg", "familias": ["ropa"] },
+    { "id": "falda", "nombre": "Falda", "articulo": "la", "imagen": "img/objetos/falda.svg", "familias": ["ropa"] },
+    { "id": "jersey", "nombre": "Jersey", "articulo": "el", "imagen": "img/objetos/jersey.svg", "familias": ["ropa"] },
+    { "id": "vestido", "nombre": "Vestido", "articulo": "el", "imagen": "img/objetos/vestido.svg", "familias": ["ropa"] },
+    { "id": "zapato", "nombre": "Zapato", "articulo": "el", "imagen": "img/objetos/zapato.svg", "familias": ["calzado"] },
+    { "id": "bota", "nombre": "Bota", "articulo": "la", "imagen": "img/objetos/bota.svg", "familias": ["calzado"] },
+    { "id": "zapatilla", "nombre": "Zapatilla de casa", "articulo": "la", "imagen": "img/objetos/zapatilla.svg", "familias": ["calzado"] },
+    { "id": "sandalia", "nombre": "Sandalia", "articulo": "la", "imagen": "img/objetos/sandalia.svg", "familias": ["calzado"] },
+    { "id": "alpargata", "nombre": "Alpargata", "articulo": "la", "imagen": "img/objetos/alpargata.svg", "familias": ["calzado"] },
+    { "id": "vaca", "nombre": "Vaca", "articulo": "la", "imagen": "img/objetos/vaca.svg", "familias": ["granja"] },
+    { "id": "cerdo", "nombre": "Cerdo", "articulo": "el", "imagen": "img/objetos/cerdo.svg", "familias": ["granja"] },
+    { "id": "oveja", "nombre": "Oveja", "articulo": "la", "imagen": "img/objetos/oveja.svg", "familias": ["granja"] },
+    { "id": "caballo", "nombre": "Caballo", "articulo": "el", "imagen": "img/objetos/caballo.svg", "familias": ["granja"] },
+    { "id": "cabra", "nombre": "Cabra", "articulo": "la", "imagen": "img/objetos/cabra.svg", "familias": ["granja"] },
+    { "id": "gallina", "nombre": "Gallina", "articulo": "la", "imagen": "img/objetos/gallina.svg", "familias": ["granja", "aves"] },
+    { "id": "paloma", "nombre": "Paloma", "articulo": "la", "imagen": "img/objetos/paloma.svg", "familias": ["aves"] },
+    { "id": "pato", "nombre": "Pato", "articulo": "el", "imagen": "img/objetos/pato.svg", "familias": ["aves"] },
+    { "id": "ciguena", "nombre": "Cigüeña", "articulo": "la", "imagen": "img/objetos/ciguena.svg", "familias": ["aves"] },
+    { "id": "loro", "nombre": "Loro", "articulo": "el", "imagen": "img/objetos/loro.svg", "familias": ["aves"] },
+    { "id": "guitarra", "nombre": "Guitarra", "articulo": "la", "imagen": "img/objetos/guitarra.svg", "familias": ["musica"] },
+    { "id": "violin", "nombre": "Violín", "articulo": "el", "imagen": "img/objetos/violin.svg", "familias": ["musica"] },
+    { "id": "tambor", "nombre": "Tambor", "articulo": "el", "imagen": "img/objetos/tambor.svg", "familias": ["musica"] },
+    { "id": "trompeta", "nombre": "Trompeta", "articulo": "la", "imagen": "img/objetos/trompeta.svg", "familias": ["musica"] },
+    { "id": "acordeon", "nombre": "Acordeón", "articulo": "el", "imagen": "img/objetos/acordeon.svg", "familias": ["musica"] },
+    { "id": "pandereta", "nombre": "Pandereta", "articulo": "la", "imagen": "img/objetos/pandereta.svg", "familias": ["musica"] },
+    { "id": "silla", "nombre": "Silla", "articulo": "la", "imagen": "img/objetos/silla.svg", "familias": ["muebles"] },
+    { "id": "mesa", "nombre": "Mesa", "articulo": "la", "imagen": "img/objetos/mesa.svg", "familias": ["muebles"] },
+    { "id": "sofa", "nombre": "Sofá", "articulo": "el", "imagen": "img/objetos/sofa.svg", "familias": ["muebles"] },
+    { "id": "cama", "nombre": "Cama", "articulo": "la", "imagen": "img/objetos/cama.svg", "familias": ["muebles"] },
+    { "id": "armario", "nombre": "Armario", "articulo": "el", "imagen": "img/objetos/armario.svg", "familias": ["muebles"] },
+    { "id": "mecedora", "nombre": "Mecedora", "articulo": "la", "imagen": "img/objetos/mecedora.svg", "familias": ["muebles"] },
+    { "id": "cepillo-dientes", "nombre": "Cepillo de dientes", "articulo": "el", "imagen": "img/objetos/cepillo-dientes.svg", "familias": ["bano"] },
+    { "id": "pasta-dientes", "nombre": "Pasta de dientes", "articulo": "la", "imagen": "img/objetos/pasta-dientes.svg", "familias": ["bano"] },
+    { "id": "peine", "nombre": "Peine", "articulo": "el", "imagen": "img/objetos/peine.svg", "familias": ["bano"] },
+    { "id": "jabon", "nombre": "Jabón", "articulo": "el", "imagen": "img/objetos/jabon.svg", "familias": ["bano"] },
+    { "id": "brocha", "nombre": "Brocha de afeitar", "articulo": "la", "imagen": "img/objetos/brocha.svg", "familias": ["bano"] },
+    { "id": "coche", "nombre": "Coche", "articulo": "el", "imagen": "img/objetos/coche.svg", "familias": ["transporte"] },
+    { "id": "autobus", "nombre": "Autobús", "articulo": "el", "imagen": "img/objetos/autobus.svg", "familias": ["transporte"] },
+    { "id": "tren", "nombre": "Tren", "articulo": "el", "imagen": "img/objetos/tren.svg", "familias": ["transporte"] },
+    { "id": "bicicleta", "nombre": "Bicicleta", "articulo": "la", "imagen": "img/objetos/bicicleta.svg", "familias": ["transporte"] },
+    { "id": "barco", "nombre": "Barco", "articulo": "el", "imagen": "img/objetos/barco.svg", "familias": ["transporte"] },
+    { "id": "avion", "nombre": "Avión", "articulo": "el", "imagen": "img/objetos/avion.svg", "familias": ["transporte"] },
+    { "id": "lapiz", "nombre": "Lápiz", "articulo": "el", "imagen": "img/objetos/lapiz.svg", "familias": ["escritorio"] },
+    { "id": "boligrafo", "nombre": "Bolígrafo", "articulo": "el", "imagen": "img/objetos/boligrafo.svg", "familias": ["escritorio"] },
+    { "id": "goma", "nombre": "Goma de borrar", "articulo": "la", "imagen": "img/objetos/goma.svg", "familias": ["escritorio"] },
+    { "id": "regla", "nombre": "Regla", "articulo": "la", "imagen": "img/objetos/regla.svg", "familias": ["escritorio"] },
+    { "id": "grapadora", "nombre": "Grapadora", "articulo": "la", "imagen": "img/objetos/grapadora.svg", "familias": ["escritorio"] },
+    { "id": "sacapuntas", "nombre": "Sacapuntas", "articulo": "el", "imagen": "img/objetos/sacapuntas.svg", "familias": ["escritorio"] },
+    { "id": "dado", "nombre": "Dado", "articulo": "el", "imagen": "img/objetos/dado.svg", "familias": ["juegos"] },
+    { "id": "domino", "nombre": "Ficha de dominó", "articulo": "la", "imagen": "img/objetos/domino.svg", "familias": ["juegos"] },
+    { "id": "naipe", "nombre": "Carta de la baraja", "articulo": "la", "imagen": "img/objetos/naipe.svg", "familias": ["juegos"] },
+    { "id": "ajedrez", "nombre": "Pieza de ajedrez", "articulo": "la", "imagen": "img/objetos/ajedrez.svg", "familias": ["juegos"] },
+    { "id": "parchis", "nombre": "Parchís", "articulo": "el", "imagen": "img/objetos/parchis.svg", "familias": ["juegos"] }
+  ]
+}

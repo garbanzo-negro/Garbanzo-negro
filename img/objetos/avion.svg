@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 160 160" width="160" height="160" role="img" aria-label="Avión"><title>Avión</title><g fill="none" stroke="#3B332D" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"><path fill="#D5D3CF" d="M80 74 L96 48 L108 48 L100 74 Z"/>
+<path fill="#2F4A6B" d="M124 72 L140 36 L152 36 L148 76 Z"/>
+<path fill="#F4F4F2" d="M14 86 Q14 70 36 70 L140 70 Q152 70 152 80 Q150 92 136 94 L34 94 Q14 94 14 86 Z"/>
+<path fill="#CFE0EE" d="M20 76 Q24 72 32 72 L32 80 L18 80 Z"/>
+<path stroke="#2F4A6B" stroke-width="4" d="M24 88 L142 88"/><circle cx="40" cy="78" r="2.6" fill="#2F4A6B" stroke="none"/><circle cx="49" cy="78" r="2.6" fill="#2F4A6B" stroke="none"/><circle cx="58" cy="78" r="2.6" fill="#2F4A6B" stroke="none"/><circle cx="67" cy="78" r="2.6" fill="#2F4A6B" stroke="none"/><circle cx="76" cy="78" r="2.6" fill="#2F4A6B" stroke="none"/><circle cx="85" cy="78" r="2.6" fill="#2F4A6B" stroke="none"/><circle cx="94" cy="78" r="2.6" fill="#2F4A6B" stroke="none"/><circle cx="103" cy="78" r="2.6" fill="#2F4A6B" stroke="none"/><circle cx="112" cy="78" r="2.6" fill="#2F4A6B" stroke="none"/>
+<path fill="#D5D3CF" d="M66 88 L100 128 L116 128 L96 88 Z"/>
+<ellipse cx="86" cy="108" rx="12" ry="6" fill="#C9CDD2" transform="rotate(48 86 108)"/>
+<path fill="#D5D3CF" d="M130 80 L156 88 L134 90 Z"/></g></svg>

@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 160 160" width="160" height="160" role="img" aria-label="Pasta de dientes"><title>Pasta de dientes</title><g fill="none" stroke="#3B332D" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"><g transform="rotate(-24 80 80)">
+<path fill="#FFFFFF" d="M44 56 L118 48 L118 112 L44 104 Q32 96 32 80 Q32 64 44 56 Z"/>
+<path fill="#3E6A9A" stroke="none" d="M56 60 L110 54 L110 106 L56 100 Z"/>
+<path stroke="#FFFFFF" stroke-width="5" d="M62 80 L104 80"/>
+<path stroke="#C8403A" stroke-width="4" d="M62 70 L104 68 M62 90 L104 92"/>
+<path d="M44 56 L118 48 L118 112 L44 104"/>
+<rect x="116" y="44" width="14" height="72" rx="2" fill="#FFFFFF"/>
+<path stroke-width="2" d="M120 48 L120 112 M125 48 L125 112"/>
+<rect x="12" y="68" width="22" height="24" rx="3" fill="#3E6A9A"/>
+<path stroke="#2E5480" stroke-width="2" d="M18 70 L18 90 M24 70 L24 90"/></g></g></svg>

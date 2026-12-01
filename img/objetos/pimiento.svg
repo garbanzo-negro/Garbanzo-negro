@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 160 160" width="160" height="160" role="img" aria-label="Pimiento"><title>Pimiento</title><g fill="none" stroke="#3B332D" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"><path fill="#C93A34" d="M80 52 C64 40 36 46 36 76 C36 108 50 138 64 144 C72 147 76 138 80 138 C84 138 88 147 96 144 C110 138 124 108 124 76 C124 46 96 40 80 52 Z"/>
+<path stroke="#A22A26" stroke-width="3" d="M80 60 Q84 100 80 134 M60 64 Q52 100 62 136 M100 64 Q108 100 98 136"/>
+<ellipse cx="54" cy="80" rx="5" ry="14" fill="#DE5E58" stroke="none" transform="rotate(10 54 80)"/>
+<path fill="#4E7A34" d="M62 52 Q80 38 98 52 Q80 60 62 52 Z"/>
+<path d="M80 48 Q80 30 92 20" fill="none" stroke="#3B332D" stroke-width="13" /><path d="M80 48 Q80 30 92 20" fill="none" stroke="#4E7A34" stroke-width="6" /></g></svg>

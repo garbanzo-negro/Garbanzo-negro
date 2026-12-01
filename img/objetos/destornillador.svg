@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 160 160" width="160" height="160" role="img" aria-label="Destornillador"><title>Destornillador</title><g fill="none" stroke="#3B332D" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"><g transform="rotate(-38 80 80)">
+<path fill="#C9CDD2" d="M76 20 L84 20 L84 92 L76 92 Z"/>
+<path fill="#9AA1A8" d="M77 8 L83 8 L84 20 L76 20 Z"/>
+<rect x="72" y="88" width="16" height="10" rx="2" fill="#9AA1A8"/>
+<rect x="66" y="96" width="28" height="56" rx="12" fill="#C94A3A"/>
+<path stroke="#9E3428" stroke-width="3" d="M74 104 L74 144 M80 104 L80 144 M86 104 L86 144"/></g></g></svg>

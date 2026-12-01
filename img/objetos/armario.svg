@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 160 160" width="160" height="160" role="img" aria-label="Armario"><title>Armario</title><g fill="none" stroke="#3B332D" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"><rect x="30" y="20" width="100" height="118" fill="#B98A5A"/>
+<rect x="24" y="12" width="112" height="12" rx="3" fill="#8A5E36"/>
+<rect x="26" y="136" width="108" height="8" rx="2" fill="#8A5E36"/>
+<path fill="#8A5E36" d="M32 144 L40 144 L40 150 L32 150 Z M120 144 L128 144 L128 150 L120 150 Z"/>
+<rect x="38" y="30" width="40" height="100" rx="2" fill="#D9B07A"/><rect x="82" y="30" width="40" height="100" rx="2" fill="#D9B07A"/>
+<rect x="45" y="38" width="26" height="40" rx="2" stroke="#B98A5A" stroke-width="2.5"/><rect x="45" y="84" width="26" height="38" rx="2" stroke="#B98A5A" stroke-width="2.5"/>
+<rect x="89" y="38" width="26" height="40" rx="2" stroke="#B98A5A" stroke-width="2.5"/><rect x="89" y="84" width="26" height="38" rx="2" stroke="#B98A5A" stroke-width="2.5"/>
+<circle cx="74" cy="80" r="3.5" fill="#D9A93A" stroke-width="2"/><circle cx="86" cy="80" r="3.5" fill="#D9A93A" stroke-width="2"/></g></svg>

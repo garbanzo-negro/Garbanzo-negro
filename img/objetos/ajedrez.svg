@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 160 160" width="160" height="160" role="img" aria-label="Pieza de ajedrez"><title>Pieza de ajedrez</title><g fill="none" stroke="#3B332D" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"><path fill="#F1EBDD" d="M42 146 L118 146 L118 136 Q118 126 106 124 L54 124 Q42 126 42 136 Z"/>
+<rect x="52" y="112" width="56" height="13" rx="4" fill="#F1EBDD"/>
+<path fill="#F1EBDD" d="M58 112 L66 68 L94 68 L102 112 Z"/>
+<rect x="56" y="58" width="48" height="11" rx="4" fill="#F1EBDD"/>
+<path fill="#F1EBDD" d="M60 58 Q54 38 70 36 L90 36 Q106 38 100 58 Z"/>
+<path fill="#F1EBDD" d="M76 36 L76 28 L70 28 L70 22 L76 22 L76 14 L84 14 L84 22 L90 22 L90 28 L84 28 L84 36 Z"/>
+<path stroke="#D6CBB2" stroke-width="3" d="M70 74 L64 108 M68 42 Q64 50 66 56"/></g></svg>

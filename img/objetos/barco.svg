@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 160 160" width="160" height="160" role="img" aria-label="Barco"><title>Barco</title><g fill="none" stroke="#3B332D" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"><path stroke="#3E6A9A" stroke-width="3.5" d="M8 138 Q20 130 32 138 T56 138 T80 138 T104 138 T128 138 T152 138"/>
+<path d="M80 112 L80 16" fill="none" stroke="#3B332D" stroke-width="10" /><path d="M80 112 L80 16" fill="none" stroke="#8A5E36" stroke-width="3" />
+<path fill="#C8403A" d="M80 16 L98 21 L80 26 Z" stroke-width="2.5"/>
+<path fill="#FFFFFF" d="M86 24 Q120 60 132 104 L86 104 Z"/>
+<path fill="#F1EBDD" d="M74 32 Q46 70 30 104 L74 104 Z"/>
+<path fill="#8A5E36" d="M18 108 L144 108 L126 132 L36 132 Z"/>
+<path stroke="#FBF8F1" stroke-width="3" d="M26 116 L138 116"/></g></svg>
